@@ -1,0 +1,36 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Env & secrets
+.env
+.env.*.local
+sa-key.json
+*.pem
+*.key
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Docker
+docker-compose.override.yml
+
+# Remix / Contracts artifacts
+contracts/*.json
+!contracts/HeritaLedgerAbi.json   # keep ABI JSON we export manually
+
+# GCP credentials
+gcloud-key.json
+
